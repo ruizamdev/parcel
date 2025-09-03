@@ -1,0 +1,33 @@
+{
+  "name": "parcel",
+  "version": "1.0.0",
+  "description": "Curso de parcel",
+  "keywords": [
+    "javascript",
+    "parcel",
+    "web",
+    "packager"
+  ],
+  "homepage": "https://github.com/ruizamdev/parcel#readme",
+  "bugs": {
+    "url": "https://github.com/ruizamdev/parcel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ruizamdev/parcel.git"
+  },
+  "license": "MIT",
+  "author": "Armando Ruiz <artmx@proton.me>",
+  "type": "commonjs",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel serve --port 8080 src/index.html",
+    "build": "parcel build src/index.html --public-url ./"
+  },
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "posthtml-include": "^2.0.1"
+  }
+}
